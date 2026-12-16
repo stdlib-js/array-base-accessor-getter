@@ -2,6 +2,50 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-16)
+
+<section class="features">
+
+### Features
+
+-   [`c523f46`](https://github.com/stdlib-js/stdlib/commit/c523f467548f77077e41d9f56e2a763f4dbb5740) - add `uint64`, `int64`, and `bool` support to `array/base/accessor-getter` [(#17550)](https://github.com/stdlib-js/stdlib/pull/17550)
+
+</section>
+
+<!-- /.features -->
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`c523f46`](https://github.com/stdlib-js/stdlib/commit/c523f467548f77077e41d9f56e2a763f4dbb5740) - **feat:** add `uint64`, `int64`, and `bool` support to `array/base/accessor-getter` [(#17550)](https://github.com/stdlib-js/stdlib/pull/17550) _(by Abdul Kaium)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Abdul Kaium
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-08)
